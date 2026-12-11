@@ -3,7 +3,9 @@ export const fetchProducts = async () => {
         ? '/breads'
         : window.location.pathname
 
-    const URL_BASE = 'https://backend-e-commerce-comidasargentinasjb-ii4kmkkfx-matifiordelli.vercel.app'
+//    const URL_BASE = 'https://backend-e-commerce-comidasargentinasjb-ii4kmkkfx-matifiordelli.vercel.app'
+    const URL_BASE = 'https://backend-e-commerce-comidasargentinasjb.vercel.app'
+    
     let url = `${URL_BASE}${param}`
 
     return fetch(url)
